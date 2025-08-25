@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Bar Infromation -->
+    <title>Homepage :: Samdhi</title>
+    <link rel="icon" href="assets/images/icons/calorie-icon.ico" />
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="dicoding:email" content="idwimeianto@gmail.com" />
+    <!-- Links -->
+    <link rel="stylesheet" href="assets/style/style.css" />
+    <!-- Scripts -->
+    <script
+      src="https://kit.fontawesome.com/f478fcb3a9.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://kit.fontawesome.com/6f3c04f8e8.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="preloader-image">
+        <img src="assets/images/loading-food-first.svg" class="first-image" />
+        <img src="assets/images/loading-food-second.svg" class="second-image" />
+        <img src="assets/images/loading-food-third.svg" class="third-image" />
+        <img src="assets/images/loading-food-fourth.svg" class="fourth-image" />
+        <img src="assets/images/loading-food-fifth.svg" class="fifth-image" />
+      </div>
+      <p class="preloader-text">Now Loading</p>
+    </div>
+
+    <!-- Homepage -->
+    <nav>
+      <a href="#">
+        <img
+          src="assets/images/calories-logo.svg"
+          alt="web logo"
+          class="navigation-logo"
+        />
+      </a>
+      <ul class="navigation-list">
+        <li class="navigation-item-list">
+          <a href="#hero-container" class="navigation-item-list-link"
+            >Home
+            <span class="navigation-slide"></span>
+          </a>
+        </li>
+        <li class="navigation-item-list">
+          <a href="#feature-container" class="navigation-item-list-link"
+            >Feature
+            <span class="navigation-slide"></span>
+          </a>
+        </li>
+        <li class="navigation-item-list">
+          <a href="#about-container" class="navigation-item-list-link"
+            >About
+            <span class="navigation-slide"></span>
+          </a>
+        </li>
+        <li class="navigation-item-list login-list" id="login-list">
+          <a
+            href="authentication.html"
+            class="navigation-item-list-link login-link"
+            >Login
+            <span class="navigation-slide login-slide"></span>
+          </a>
+        </li>
+        <li class="navigation-item-list dashboard-list" id="dashboard-list">
+          <a href="./user" class="navigation-item-list-link login-link"
+            >Dashboard
+            <span class="navigation-slide login-slide"></span>
+          </a>
+        </li>
+      </ul>
+      <ul class="hamburger-lines">
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+    </nav>
+
+    <section id="hero-container">
+      <div class="hero-detail-container">
+        <p class="detail-title">
+          We Help Your Life Become <span>Healthier</span> Everyday!
+        </p>
+        <p class="detail-text">
+          Track, manage and define your daily calorie consumption with our
+          website. This website is easy to use and very effective calculation.
+        </p>
+        <a href="authentication.html" class="register-link">Sign Up</a>
+      </div>
+      <div class="hero-image-container">
+        <img src="assets/images/hero-logo.svg" alt="" class="hero-image" />
+      </div>
+    </section>
+
+    <section id="feature-container">
+      <div class="feature-hero">
+        <img src="assets/images/feature-cover.svg" alt="" />
+      </div>
+      <div class="feature-description">
+        <p class="feature-title">We provide interesting features</p>
+        <div class="feature-inner-container">
+          <p class="feature-list">&bull; Set Your Calories Goal</p>
+          <p class="feature-text">
+            You can set a daily to monthly calorie target that you want to
+            achieve.
+            <input
+              type="text"
+              id="food-name"
+              placeholder="Food Name"
+              autocomplete="off"
+            />
+          </p>
+        </div>
+        <div class="feature-inner-container">
+          <p class="feature-list">&bull; Regulate The Food Eaten</p>
+          <p class="feature-text">
+            You can control the food you eat every day.
+          </p>
+        </div>
+        <div class="feature-inner-container">
+          <p class="feature-list">&bull; Viewing Calorie Count</p>
+          <p class="feature-text">
+            You can see the number of calories in the food you consume with
+            valid data from a trusted API.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="assets/script/app.js" type="module"></script>
+  </body>
+</html>
